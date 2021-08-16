@@ -20,3 +20,6 @@ Guilded API uses Websocket to send you events and you send HTTP requests to do a
 Usage: `disconnect`<br>
 ![disconnected](https://user-images.githubusercontent.com/40854260/129580572-8ba07fe5-b864-4e88-b58b-fb6a3092db63.png)
 ![msg sent after disconnecting](https://user-images.githubusercontent.com/40854260/129580611-5f39e4e4-e1ea-436c-b14a-2c53cbdef77f.png)
+## Other functions
+G4JDebugger can perform most of the operations that Guilded4J implements. Type `help` to see the G4JDebugger command list:
+![help](https://user-images.githubusercontent.com/40854260/129578335-9e844a4a-a4b8-47b4-bee1-0f5615ad6ff6.png)
