@@ -31,7 +31,7 @@ After that the file will look like this:
         <dependency>
             <groupId>vip.floatationdevice</groupId>
             <artifactId>guilded4j</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0-SNAPSHOT3</version>
         </dependency>
     </dependencies>
 ...
