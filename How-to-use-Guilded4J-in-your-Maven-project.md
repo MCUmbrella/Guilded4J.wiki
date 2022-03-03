@@ -1,5 +1,5 @@
 Open your pom.xml and then:
-- Add repository from URL "http://maven.floatationdevice.vip/"<br>
+- Add repository from URL "https://maven.floatationdevice.vip/"<br>
 After that the file will look like this:
 ```XML
 ...
