@@ -12,7 +12,7 @@ After that the file will look like this:
         </repository>
         <repository>
             <id>floatationdevice</id>
-            <url>http://maven.floatationdevice.vip/</url>
+            <url>https://maven.floatationdevice.vip/</url>
         </repository>
     </repositories>
 ...
