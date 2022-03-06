@@ -9,4 +9,5 @@
 # What if there's some performance issues?
 > What if your computer is still using a 8086 CPU?
 # Can I contribute to this?
-> Of course you can. Remember: adapt to the code style and don't write lambda expressions.
+> Of course you can. Finally there's a person willing to take practical action.<br>
+> Remember: adapt to the code style and don't write lambda expressions.
