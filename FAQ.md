@@ -6,4 +6,4 @@
 > Why don't you go down the path that others have already built for you and choose to start over yourself? You thought you could show yourself like this? **Waste of life.** You can spend this time on something meaningful.
 > Also, don't complain that the file size is too large. You have something else on hand other than a floppy disk.
 # Can I contribute to this?
-> Of course you can. Remember: adapt to the code style and don't write `->`s.
+> Of course you can. Remember: adapt to the code style and don't write lambda expressions.
