@@ -1,3 +1,7 @@
+# CAUTION!
+**This page is outdated. G4JDebugger still exists but has been moved out of the 'main' code directory. You need some other ways to launch it.**
+
+I'll update this page sooner or later.
 # Intro
 Guilded4J now has a built-in debugger(aka G4JDebugger). It looks like an interactive console chat interface using Linux commands. You can launch the debugger by using a shell command like this:<br>
 `java -cp guilded4j-1.0-SNAPSHOT-jar-with-dependencies.jar vip.floatationdevice.guilded4j.G4JDebugger`<br>
