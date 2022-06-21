@@ -61,4 +61,83 @@ client.ws.connect();
 > - Function `connectBlock()` blocks the execution of the current thread until the connection succeeds or fails, but both of them will eventually run in a new thread after a successful connection. Your program won't exit until the thread where the WebSocket client is running exits.
 # Step 4: Run your code and test its functionality
 > [Watch video demo](https://user-images.githubusercontent.com/40854260/174712484-30ea76c8-e0c2-4e49-b767-aceb1d8ceb2e.mp4)
+
 You are now ready to test. If there is no problem, your bot will send "hi!" when you send "hello" in a channel.
+
+# Source:
+<details><summary>/org/example/G4JTest.java</summary><p>
+
+```java
+package org.example;
+
+import com.google.common.eventbus.Subscribe;
+import vip.floatationdevice.guilded4j.G4JClient;
+import vip.floatationdevice.guilded4j.event.ChatMessageCreatedEvent;
+
+public class G4JTest
+{
+    public static G4JClient client = new G4JClient("gapi_PGJ6F/40IPiRRs7o+Bj32TwGGkeGkvXnHP7xdpQp/gendruHlD1KlK+67dewOZEvvuxD2Zg6lsFWQvDayeAcBg==");
+
+    public static class EventHandler
+    {
+        @Subscribe
+        public void onMessage(ChatMessageCreatedEvent event)
+        {
+            if(event.getChatMessageObject().getContent().equals("hello"))
+                client.getChatMessageManager().createChannelMessage(
+                        event.getChatMessageObject().getChannelId(),
+                        "hi!",
+                        null,
+                        null,
+                        null,
+                        null
+                );
+        }
+    }
+
+    public static void main(String[] args)
+    {
+        client.ws.eventBus.register(new EventHandler());
+        client.ws.connect();
+    }
+}
+```
+
+</p></details>
+<details><summary>/pom.xml</summary><p>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>G4JTest</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>floatationdevice</id>
+            <url>https://maven.floatationdevice.vip/</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>vip.floatationdevice</groupId>
+            <artifactId>guilded4j</artifactId>
+            <version>0.9.2</version>
+        </dependency>
+    </dependencies>
+
+</project>
+```
+
+</p></details>
