@@ -38,8 +38,8 @@ public void onMessage(ChatMessageCreatedEvent event) // Listen to the event of r
     client.getChatMessageManager().createChannelMessage( // Send a message using the message manager
       event.getChatMessageObject().getChannelId(), // Send to the channel "hello" belongs to
       "hi!", // Send "hi!"
-      null,  // Not sending embed(s)
-      null,  // Not sending as reply
+      null,  // Embed(s) to send. Currently not used
+      null,  // UUID of the message(s) to reply to. Currently not used
       null,  // Whether to reply privately. Currently not used
       null   // Whether to reply silently. Currently not used
     );
