@@ -11,6 +11,7 @@ You end up with a bot that sends "hi!" after someone sends "hello".
 ```java
 G4JClient client = new G4JClient("YOUR AUTH TOKEN"); // Modifiers have been omitted, add your own according to the actual situation of your code
 ```
+Guilded4J consists of many separate components ([RestManagers](https://github.com/MCUmbrella/Guilded4J/blob/master/src/main/java/vip/floatationdevice/guilded4j/rest) for managing HTTP requests and [G4JWebSocketClient](https://github.com/MCUmbrella/Guilded4J/blob/master/src/main/java/vip/floatationdevice/guilded4j/G4JWebSocketClient.java) for managing WebSocket connections) and [G4JClient](https://github.com/MCUmbrella/Guilded4J/blob/master/src/main/java/vip/floatationdevice/guilded4j/G4JClient.java) merges these components together so that you don't have to manually create instances of them one by one. It is more suitable for use in situations with a wide range of operations (such as some multipurpose bots that combine management and entertainment). It is used in this article to make it easier for beginners.
 # Step 2: Create event handler
 > [Watch video demo](https://user-images.githubusercontent.com/40854260/174709349-030f4b57-8386-463b-8a89-da427ff5ad81.mp4)
 
