@@ -64,7 +64,8 @@ client.ws.connect();
 
 You are now ready to test. If there is no problem, your bot will send "hi!" when you send "hello" in a channel.
 
-# Source:
+# Extra resources
+## Source code of the example
 <details><summary>/org/example/G4JTest.java</summary><p>
 
 ```java
@@ -141,3 +142,7 @@ public class G4JTest
 ```
 
 </p></details>
+
+## How to create runnable JAR file
+
+https://stackoverflow.com/questions/1729054/including-dependencies-in-a-jar-with-maven
