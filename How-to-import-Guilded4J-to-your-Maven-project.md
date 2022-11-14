@@ -36,6 +36,8 @@ After that the file will look like this:
     </dependencies>
 ...
 ```
-3. Re-import to start using Guilded4J
+3. Re-import the Maven project if needed
 
-NOTE: You can browse the ~fake~ Maven repository by browsing https://github.com/MCUmbrella/maven. (The repository will be migrated to Maven Central after the bot API's public release)
+**NOTE:**
+- The value in the `<version>` tag doesn't always have to be `0.9.2`. You can go to the [release page](https://github.com/MCUmbrella/Guilded4J/releases) to check the full version list
+- You can browse the ~fake~ Maven repository by browsing https://github.com/MCUmbrella/maven. (The repository will be migrated to Maven Central after the bot API's public release)
