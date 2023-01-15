@@ -1,3 +1,8 @@
+# CAUTION!
+**This tutorial is deprecated, the new version is on its way.**
+
+<br>
+
 > _**In this article, I assume you know the basics of IntelliJ Idea and have correctly [imported Guilded4J in your Maven project](https://github.com/MCUmbrella/Guilded4J/wiki/How-to-import-Guilded4J-to-your-Maven-project).**_<br>
 You end up with a bot that sends "hi!" after someone sends "hello".<br>
 Please note that this tutorial was written using G4J 0.9.2 and some function names may have minor changes in later versions. The IDE's auto-completion feature will help you.
